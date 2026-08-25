@@ -1,0 +1,14 @@
+{
+  "title": "Disability Employment by State",
+  "description": "State-level statistics on employment among people with disabilities.",
+  "format": "CSV",
+  "geographic_level": "U.S. state",
+  "year": 2023,
+  "fields": [
+    "state",
+    "year",
+    "labor_force_participation_rate",
+    "employment_rate",
+    "population_with_disability"
+  ]
+}
